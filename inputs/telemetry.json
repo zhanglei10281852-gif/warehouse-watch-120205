@@ -1,0 +1,199 @@
+{
+  "events": [
+    {
+      "receivedAt": 12,
+      "device": "FX2",
+      "type": "series",
+      "payload": {
+        "samples": [
+          [
+            7,
+            31
+          ],
+          [
+            12,
+            38
+          ]
+        ]
+      }
+    },
+    {
+      "receivedAt": 18,
+      "device": "M1",
+      "type": "series",
+      "payload": {
+        "binding": "a9",
+        "samples": [
+          [
+            12,
+            39
+          ],
+          [
+            18,
+            46
+          ]
+        ]
+      }
+    },
+    {
+      "receivedAt": 23,
+      "device": "FX2",
+      "type": "series",
+      "payload": {
+        "samples": [
+          [
+            18,
+            45
+          ],
+          [
+            23,
+            47
+          ]
+        ]
+      }
+    },
+    {
+      "receivedAt": 25,
+      "device": "west-2",
+      "type": "aisle-enter",
+      "payload": {
+        "aisle": "west",
+        "assignment": "TD-1",
+        "observedAt": 24
+      }
+    },
+    {
+      "receivedAt": 26,
+      "device": "C2",
+      "type": "door",
+      "payload": {
+        "open": true,
+        "observedAt": 25
+      }
+    },
+    {
+      "receivedAt": 29,
+      "device": "M1",
+      "type": "series",
+      "payload": {
+        "binding": "a9",
+        "samples": [
+          [
+            23,
+            48
+          ],
+          [
+            29,
+            45
+          ]
+        ]
+      }
+    },
+    {
+      "receivedAt": 35,
+      "device": "C3",
+      "type": "place",
+      "payload": {
+        "part": "BX7",
+        "previous": "C2:L",
+        "cell": "C3:U",
+        "observedAt": 32
+      }
+    },
+    {
+      "receivedAt": 39,
+      "device": "FX3",
+      "type": "maximum",
+      "payload": {
+        "from": 30,
+        "to": 38,
+        "C": 53
+      }
+    },
+    {
+      "receivedAt": 44,
+      "device": "C2",
+      "type": "door",
+      "payload": {
+        "open": false,
+        "observedAt": 43
+      }
+    },
+    {
+      "receivedAt": 46,
+      "device": "M2",
+      "type": "maximum",
+      "payload": {
+        "binding": "b4",
+        "from": 21,
+        "to": 45,
+        "C": 46
+      }
+    },
+    {
+      "receivedAt": 50,
+      "device": "west-2",
+      "type": "inspect",
+      "payload": {
+        "assignment": "TD-1",
+        "cell": "C2:R",
+        "object": "BX8",
+        "C": 44,
+        "observedAt": 48
+      }
+    },
+    {
+      "receivedAt": 58,
+      "device": "FX2",
+      "type": "series",
+      "payload": {
+        "samples": [
+          [
+            45,
+            45
+          ],
+          [
+            50,
+            46
+          ],
+          [
+            56,
+            46
+          ]
+        ]
+      }
+    },
+    {
+      "receivedAt": 67,
+      "device": "west-2",
+      "type": "aisle-exit",
+      "payload": {
+        "aisle": "west",
+        "assignment": "TD-1",
+        "observedAt": 64
+      }
+    },
+    {
+      "receivedAt": 77,
+      "device": "M1",
+      "type": "series",
+      "payload": {
+        "binding": "a9",
+        "samples": [
+          [
+            65,
+            29
+          ],
+          [
+            72,
+            28
+          ],
+          [
+            76,
+            28
+          ]
+        ]
+      }
+    }
+  ]
+}

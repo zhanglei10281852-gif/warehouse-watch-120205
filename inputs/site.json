@@ -1,0 +1,101 @@
+{
+  "racks": {
+    "C2": {
+      "aisle": "west",
+      "cells": [
+        "L",
+        "R"
+      ],
+      "coverWhenShut": [
+        "FX2"
+      ]
+    },
+    "C3": {
+      "aisle": "east",
+      "cells": [
+        "U",
+        "D"
+      ],
+      "coverWhenShut": [
+        "FX3"
+      ]
+    },
+    "C4": {
+      "aisle": "west",
+      "cells": [
+        "U"
+      ],
+      "coverWhenShut": [
+        "FX4"
+      ]
+    }
+  },
+  "sensors": {
+    "FX2": {
+      "scope": "C2",
+      "mode": "series",
+      "maxGapS": 7
+    },
+    "FX3": {
+      "scope": "C3",
+      "mode": "max",
+      "maxGapS": 30
+    },
+    "FX4": {
+      "scope": "C4",
+      "mode": "series",
+      "maxGapS": 8
+    },
+    "M1": {
+      "scope": "attachment",
+      "mode": "series",
+      "maxGapS": 8
+    },
+    "M2": {
+      "scope": "attachment",
+      "mode": "max",
+      "maxGapS": 25
+    }
+  },
+  "policy": {
+    "alertC": 41,
+    "continuousS": 12,
+    "urgentC": 52,
+    "urgentResponseS": 35,
+    "unattributedResponseS": 48,
+    "returnCheckS": 30,
+    "returnCMax": 30,
+    "aisleCapacity": 1
+  },
+  "teams": {
+    "west-2": {
+      "base": "west",
+      "travelS": {
+        "west": 7,
+        "east": 29
+      }
+    },
+    "east-1": {
+      "base": "east",
+      "travelS": {
+        "west": 25,
+        "east": 6
+      }
+    }
+  },
+  "intake": {
+    "BX7": {
+      "cell": "C2:L",
+      "sensor": "M1",
+      "binding": "a9"
+    },
+    "BX8": {
+      "cell": "C2:R",
+      "sensor": "M2",
+      "binding": "b4"
+    },
+    "BX9": {
+      "cell": "C4:U"
+    }
+  }
+}
