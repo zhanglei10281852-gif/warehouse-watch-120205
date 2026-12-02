@@ -194,6 +194,18 @@
           ]
         ]
       }
+    },
+    {
+      "receivedAt": 83,
+      "device": "east-1",
+      "type": "inspect",
+      "payload": {
+        "assignment": "TD-2",
+        "cell": "C3:U",
+        "object": "BX7",
+        "C": 28,
+        "observedAt": 79
+      }
     }
   ]
 }
